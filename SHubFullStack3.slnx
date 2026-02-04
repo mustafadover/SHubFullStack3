@@ -1,0 +1,21 @@
+<Solution>
+  <Project Path="Konu01Degiskenler/Konu01Degiskenler.csproj" />
+  <Project Path="Konu02TipDonusumleri/Konu02TipDonusumleri.csproj" Id="aaedcaa5-b216-4b23-a4bc-e4e3a1f8ad40" />
+  <Project Path="Konu03Operatorler/Konu03Operatorler.csproj" Id="4dd65048-fda6-42fc-b241-29fb237c491e" />
+  <Project Path="Konu04KararYapilari/Konu04KararYapilari.csproj" Id="34c495ed-2984-4857-9bcf-e0ff9c5b2385" />
+  <Project Path="Konu05Metotlar/Konu05Metotlar.csproj" Id="1dfe7393-118c-48a6-8728-60320f5e3b60" />
+  <Project Path="Konu06Diziler/Konu06Diziler.csproj" Id="41d28e75-75c7-41dc-8951-380c5a840173" />
+  <Project Path="Konu07Donguler/Konu07Donguler.csproj" Id="d5e85c25-0a14-4707-b026-348c9fdbdf60" />
+  <Project Path="Konu08SiniflarClasses/Konu08SiniflarClasses.csproj" Id="945e866e-39df-4979-a003-7cb0890ea256" />
+  <Project Path="Konu09StructYapilar/Konu09StructYapilar.csproj" Id="42014820-8928-4540-8893-a520bc8c5a88" />
+  <Project Path="Konu10StringSinifi/Konu10StringSinifi.csproj" Id="9c234f2b-517b-4a05-a93d-becfee86dd8f" />
+  <Project Path="Konu11Enumlar/Konu11Enumlar.csproj" Id="82c98297-c543-4dc3-8c14-84c59178138e" />
+  <Project Path="Konu12KalitimInheritance/Konu12KalitimInheritance.csproj" Id="bd28a8fd-948e-47c6-b5a9-5888b404d719" />
+  <Project Path="Konu13KapsullemeEncapsulation/Konu13KapsullemeEncapsulation.csproj" Id="b6b303b7-5dfc-402f-93f5-ed04ca312d99" />
+  <Project Path="Konu14InterfacesArayuzler/Konu14InterfacesArayuzler.csproj" Id="f39a249c-c5b7-497d-970c-e9398bafaf10" />
+  <Project Path="Konu15AbstractClasses/Konu15AbstractClasses.csproj" Id="82a1c302-03a8-4d1e-b1c6-4549fdefa2f3" />
+  <Project Path="Konu16CollectionsKolleksiyonlar/Konu16CollectionsKolleksiyonlar.csproj" Id="498dc674-517c-4a00-857e-1c586919a46b" />
+  <Project Path="Konu17HataYonetimi/Konu17HataYonetimi.csproj" Id="6dac35c8-cceb-41f7-af76-8a5162808df4" />
+  <Project Path="Konu18SOLIDPrensipleri/Konu18SOLIDPrensipleri.csproj" Id="19db26c8-acc7-46dd-95a0-5dac33bf91d5" />
+  <Project Path="WindowsFormsEgitim/WindowsFormsEgitimi.csproj" Id="15019144-5585-4d9d-ae4b-3de1e79f76b0" />
+</Solution>
