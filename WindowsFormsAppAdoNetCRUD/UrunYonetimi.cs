@@ -19,10 +19,15 @@ namespace WindowsFormsAppAdoNetCRUD
         UrunDAL dAL = new UrunDAL();
         void Yukle()
         {
-            dgvUrunler.DataSource = dAL.GetDataTable("select * from categories");
+            dgvUrunler.DataSource = dAL.GetDataTable("select * from products");
             btnEkle.Enabled = true;
             btnGuncelle.Enabled = false;
             btnSil.Enabled = false;
+        }
+
+        private void UrunYonetimi_Load(object sender, EventArgs e)
+        {
+            Yukle();
         }
     }
 }
