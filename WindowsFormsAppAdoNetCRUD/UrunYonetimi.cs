@@ -71,7 +71,6 @@ namespace WindowsFormsAppAdoNetCRUD
             txtStok.Text = dgvUrunler.CurrentRow.Cells[5].Value.ToString();
             txtUrunFiyati.Text = dgvUrunler.CurrentRow.Cells[6].Value.ToString();
             
-
             btnEkle.Enabled = false;
             btnGuncelle.Enabled = true;
             btnSil.Enabled = true;
