@@ -17,6 +17,7 @@
   <Project Path="Konu16CollectionsKolleksiyonlar/Konu16CollectionsKolleksiyonlar.csproj" Id="498dc674-517c-4a00-857e-1c586919a46b" />
   <Project Path="Konu17HataYonetimi/Konu17HataYonetimi.csproj" Id="6dac35c8-cceb-41f7-af76-8a5162808df4" />
   <Project Path="Konu18SOLIDPrensipleri/Konu18SOLIDPrensipleri.csproj" Id="19db26c8-acc7-46dd-95a0-5dac33bf91d5" />
+  <Project Path="WebEgitimi/WebEgitimi.csproj" Id="0209496a-79ef-4f65-ab9e-2c9a662c7143" />
   <Project Path="WindowsFormsAppAdoNetCRUD/WindowsFormsAppAdoNetCRUD.csproj" Id="04fc58ab-55cb-4fdb-ac29-9c61c682062f" />
   <Project Path="WindowsFormsAppEntityFrameworkCRUD/WindowsFormsAppEntityFrameworkCRUD.csproj" Id="24365af1-0385-4114-8d08-b00140567194" />
   <Project Path="WindowsFormsEgitim/WindowsFormsEgitimi.csproj" Id="15019144-5585-4d9d-ae4b-3de1e79f76b0" />
