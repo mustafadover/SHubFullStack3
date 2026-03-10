@@ -74,13 +74,13 @@ namespace WindowsFormsAppEntityFrameworkCRUD
                 return;
             }
             var id = (int)dgvUrunler.CurrentRow.Cells["Id"].Value;
-            var kayit = context.Produtcs.Find(id);
+            var product = context.Produtcs.Find(id);
 
-            kayit.Name = txtUrunAdi.Text;
-            kayit.Description = txtAciklama.Text;
-            kayit.IsActive = cbDurum.Checked;
-            kayit.Price = Convert.ToDecimal(txtUrunFiyati.Text);
-            kayit.Stock = Convert.ToInt32(txtStok.Text);
+            product.Name = txtUrunAdi.Text;
+            product.Description = txtAciklama.Text;
+            product.IsActive = cbDurum.Checked;
+            product.Price = Convert.ToDecimal(txtUrunFiyati.Text);
+            product.Stock = Convert.ToInt32(txtStok.Text);
 
             try
             {
@@ -100,8 +100,8 @@ namespace WindowsFormsAppEntityFrameworkCRUD
         private void btnSil_Click(object sender, EventArgs e)
         {
             var id = (int)dgvUrunler.CurrentRow.Cells["Id"].Value; // seçilen kaydın id si
-            var kayit = context.Produtcs.Find(id); // db den kaydı bul
-            context.Produtcs.Remove(kayit); // kaydı silinecek olarak işaretle
+            var product = context.Produtcs.Find(id); // db den kaydı bul
+            context.Produtcs.Remove(product); // kaydı silinecek olarak işaretle
             // değişiklikleri db işle
             var sonuc = context.SaveChanges();
             if (sonuc > 0)
