@@ -67,9 +67,12 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="CssEgitimi\Css-01-giris.html" />
     <Content Include="Global.asax" />
     <Content Include="index.html" />
     <Content Include="Resimler\Ekran Görüntüsü %281%29.png" />
+    <Content Include="Resimler\Google_logo_%282013-2015%29.svg.png" />
+    <Content Include="stil.css" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
@@ -90,7 +93,6 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="App_Data\" />
-    <Folder Include="Models\" />
   </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
