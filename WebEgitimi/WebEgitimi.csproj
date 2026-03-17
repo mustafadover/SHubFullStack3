@@ -68,9 +68,12 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="CssEgitimi\Css-01-giris.html" />
+    <Content Include="CssEgitimi\Css-02-arkaplanlar.html" />
+    <Content Include="CssEgitimi\Css-03-margin-padding.html" />
+    <Content Include="CssEgitimi\Css-04-genislik-yukseklik.html" />
+    <Content Include="CssEgitimi\Css-05-display-ozelligi.html" />
     <Content Include="Global.asax" />
     <Content Include="index.html" />
-    <Content Include="Resimler\Ekran Görüntüsü %281%29.png" />
     <Content Include="Resimler\Google_logo_%282013-2015%29.svg.png" />
     <Content Include="stil.css" />
     <Content Include="Web.config" />
@@ -83,7 +86,6 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
-    <Content Include="Resimler\images.webp" />
     <None Include="Web.Debug.config">
       <DependentUpon>Web.config</DependentUpon>
     </None>
