@@ -75,8 +75,11 @@
     <Content Include="CssEgitimi\Css-06-position-ozelligi.html" />
     <Content Include="CssEgitimi\Css-07-float-ozelligi.html" />
     <Content Include="Global.asax" />
+    <Content Include="HtmlCssFlexPage.html" />
     <Content Include="HtmlCssPage.html" />
     <Content Include="HtmlPage.html" />
+    <Content Include="JavaScriptEgitimi\Konu01JavascriptGiris.html" />
+    <Content Include="JavaScriptEgitimi\Konu02Operatorler.html" />
     <Content Include="Resimler\GraphicsLogo.png" />
     <Content Include="index.html" />
     <Content Include="Resimler\Google_logo_%282013-2015%29.svg.png" />

@@ -2,12 +2,18 @@
 <html>
 <head>
     <meta charset="utf-8" />
-    <title>Html Web Site Örneği</title>
+    <title>Html Css Web Site Örneği</title>
     <style>
         #ustSerit div { float: left; width: 33%; }
         #ustMenu div { display: inline; margin-right: 1rem; }
         nav { clear: both; text-align: center;}
-        .urunler div {float: left; margin: 18px 18px 10px 0; }
+        .urunler div {float: left; max-width: 30%; padding: 18px 18px 10px 0; }
+        .urunler img {max-width: 33%;}
+        header, main, footer, .container {max-width: 1300px; margin: auto; clear:both; }
+        .row div { float: left; }
+        a { color: black; text-decoration: none; }
+        a:hover { color: crimson; }
+        ul li { display: block; }
     </style>
 </head>
 <body>
@@ -91,13 +97,14 @@
                             </span>
                         </div>
                     </div>
-                </div>                
+                </div>  
+            
         </section>
     </main>
     <footer>
-        <table>
-            <tr>
-                <td>
+        <div class="container">
+            <div class="row">
+                <div>
                     <h3>Kurumsal</h3>
                     <ul>
                         <li>
@@ -110,8 +117,8 @@
                             <a href="#">Sertifikalarımız</a>
                         </li>
                     </ul>
-                </td>
-                <td>
+                </div>
+                <div>
                     <h3>Kategoriler</h3>
                     <ul>
                         <li>
@@ -124,8 +131,8 @@
                             <a href="#">Oturma Grupları</a>
                         </li>
                     </ul>
-                </td>
-                <td>
+                </div>
+                <div>
                     <h3>Yardım & Destek; </h3>
                     <ul>
                         <li>
@@ -138,8 +145,8 @@
                             <a href="#">KVKK ve Aydınlatma Metni</a>
                         </li>
                     </ul>
-                </td>
-                <td>
+                </div>
+                <div>
                     <h3>İletişim</h3>
                     <ul>
                         <li>
@@ -152,9 +159,9 @@
                             <a href="#">Destek Merkezi</a>
                         </li>
                     </ul>
-                </td>
-            </tr>
-        </table>
+                </div>
+            </div>
+        </div>
     </footer>
 </body>
 </html>
