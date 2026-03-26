@@ -80,6 +80,10 @@
     <Content Include="HtmlPage.html" />
     <Content Include="JavaScriptEgitimi\Konu01JavascriptGiris.html" />
     <Content Include="JavaScriptEgitimi\Konu02Operatorler.html" />
+    <Content Include="JavaScriptEgitimi\Konu03KararYapilari.html" />
+    <Content Include="JavaScriptEgitimi\Konu04Donguler.html" />
+    <Content Include="JavaScriptEgitimi\Konu05Fonksiyonlar.html" />
+    <Content Include="JavaScriptEgitimi\Konu06StringMetotlari.html" />
     <Content Include="Resimler\GraphicsLogo.png" />
     <Content Include="index.html" />
     <Content Include="Resimler\Google_logo_%282013-2015%29.svg.png" />
