@@ -84,6 +84,8 @@
     <Content Include="JavaScriptEgitimi\Konu04Donguler.html" />
     <Content Include="JavaScriptEgitimi\Konu05Fonksiyonlar.html" />
     <Content Include="JavaScriptEgitimi\Konu06StringMetotlari.html" />
+    <Content Include="JavaScriptEgitimi\Konu07Olaylar.html" />
+    <Content Include="JavaScriptEgitimi\Konu08Diziler.html" />
     <Content Include="Resimler\GraphicsLogo.png" />
     <Content Include="index.html" />
     <Content Include="Resimler\Google_logo_%282013-2015%29.svg.png" />
