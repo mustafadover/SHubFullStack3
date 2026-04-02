@@ -9,15 +9,15 @@
     <h1>Konu11-Jquery-Html İşlemleri</h1>
     <h2>Metin içeriğini değiştirme</h2>
     <p id="jqiledegistir" style="border: 1px inset red"></p>
-    <p id="jqiledegistir" style="border: 1px outset red"></p>
+    <p id="jsiledegistir" style="border: 1px outset red"></p>
     <script>
         $(function () { // $(function () yapısı da döküman hazır olduğunda kodları işletir
             var secilecekEleman = $("#jqiledegistir")
             secilecekEleman.text("degistir id li elemandan gelen içerik text metoduyla değiştirildi")
             // Uncaught ReferenceError: $ is not defined hatası alırsak, sayfada jquery kütüpjhanesi yüklenmemiştir.
             // Element içeriğini javascript ile değiştirme
-            var secilecekEleman2 = document.getElementById("jqiledegistir")
-            secilecekEleman2.textContent = "bu elementin içi normal js ile değiştirildi"
+            var secilecekEleman2 = document.getElementById("jsiledegistir")
+            secilecekEleman2.textContent = "bu elementin içi normal js ile değiştirildi"                        
         });
     </script>
 
@@ -26,13 +26,13 @@
     <h2>Metin İçeriğini Alma</h2>
     <p id="jqileal">jq ile al</p>
     <p id="jsileal">js ile al</p>
-    <p id="jqmetin"></p>
-    <p id="jsmetin"></p>
+    <h3 id="jqmetin"></h3>
+    <h3 id="jsmetin"></h3>
     <script>
         // Element içeriğini jquery ile alma
         var yazi = $("#jqileal").text()
-        $("#jgmetin").text(yazi) // jquery ile elementte yazı yazma
-        // Ks ile metin alma
+        $("#jqmetin").text(yazi) // jquery ile elementte yazı yazma
+        // js ile metin alma
         var metin = document.getElementById("jsileal").textContent
         document.getElementById("jsmetin").textContent = metin
     </script>
