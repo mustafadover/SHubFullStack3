@@ -90,6 +90,7 @@
     <Content Include="JavaScriptEgitimi\Konu10-JquerySeciciler.html" />
     <Content Include="JavaScriptEgitimi\Konu11-Jquery-Html.html" />
     <Content Include="JavaScriptEgitimi\Konu12-Jquery-Css.html" />
+    <Content Include="JavaScriptEgitimi\Konu13-Jquery-DOM.html" />
     <Content Include="Resimler\GraphicsLogo.png" />
     <Content Include="index.html" />
     <Content Include="Resimler\Google_logo_%282013-2015%29.svg.png" />
