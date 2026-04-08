@@ -78,6 +78,7 @@
     <Content Include="HtmlCssFlexPage.html" />
     <Content Include="HtmlCssPage.html" />
     <Content Include="HtmlPage.html" />
+    <Content Include="JavaScriptEgitimi\Ajaxicerik.txt" />
     <Content Include="JavaScriptEgitimi\Konu01JavascriptGiris.html" />
     <Content Include="JavaScriptEgitimi\Konu02Operatorler.html" />
     <Content Include="JavaScriptEgitimi\Konu03KararYapilari.html" />
@@ -91,6 +92,9 @@
     <Content Include="JavaScriptEgitimi\Konu11-Jquery-Html.html" />
     <Content Include="JavaScriptEgitimi\Konu12-Jquery-Css.html" />
     <Content Include="JavaScriptEgitimi\Konu13-Jquery-DOM.html" />
+    <Content Include="JavaScriptEgitimi\Konu14-Jquery-efektler.html" />
+    <Content Include="JavaScriptEgitimi\Konu15-Jquery-Ajax.html" />
+    <Content Include="JavaScriptEgitimi\Konu16-Javascript-Dunyasi.html" />
     <Content Include="Resimler\GraphicsLogo.png" />
     <Content Include="index.html" />
     <Content Include="Resimler\Google_logo_%282013-2015%29.svg.png" />
