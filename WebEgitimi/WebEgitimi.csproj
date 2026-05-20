@@ -79,6 +79,7 @@
     <Content Include="BootstrapEgitimi\Ders10Listeler.html" />
     <Content Include="BootstrapEgitimi\Ders11TableClasslari.html" />
     <Content Include="BootstrapEgitimi\Ders12Kompenentler.html" />
+    <Content Include="BootstrapEgitimi\ders13OrnekTasarim.html" />
     <Content Include="Content\bootstrap-grid.css" />
     <Content Include="Content\bootstrap-grid.min.css" />
     <Content Include="Content\bootstrap-grid.rtl.css" />
@@ -123,10 +124,21 @@
     <Content Include="JavaScriptEgitimi\Konu14-Jquery-efektler.html" />
     <Content Include="JavaScriptEgitimi\Konu15-Jquery-Ajax.html" />
     <Content Include="JavaScriptEgitimi\Konu16-Javascript-Dunyasi.html" />
+    <Content Include="Resimler\bookdragon-web-development-4202909_1920.png" />
+    <Content Include="Resimler\ccheminot-google-1088003_1920.png" />
+    <Content Include="Resimler\clker-free-vector-images-logo-27046_1920.png" />
+    <Content Include="Resimler\doom.png" />
+    <Content Include="Resimler\ferrari-logo-png_seeklogo-53764.png" />
+    <Content Include="Resimler\google new.png" />
+    <Content Include="Resimler\google.png" />
     <Content Include="Resimler\GraphicsLogo.png" />
     <Content Include="index.html" />
     <Content Include="Resimler\Google_logo_%282013-2015%29.svg.png" />
+    <Content Include="Resimler\img.icons8.png" />
+    <Content Include="Resimler\internet.png" />
+    <Content Include="Resimler\kia-new-2021-logo-png_seeklogo-394641.png" />
     <Content Include="Resimler\Logo.png" />
+    <Content Include="Resimler\openclipart-vectors-angry-1294363_1920.png" />
     <Content Include="Resimler\SmallLogo.png" />
     <Content Include="Resimler\SplashScreen.png" />
     <Content Include="Resimler\SplashScreenImage.png" />
@@ -134,6 +146,7 @@
     <Content Include="Resimler\Square44x44Logo.png" />
     <Content Include="Resimler\StoreLogo.png" />
     <Content Include="Resimler\WideLogo.png" />
+    <Content Include="Resimler\youtube.png" />
     <Content Include="Scripts\bootstrap.bundle.js" />
     <Content Include="Scripts\bootstrap.bundle.min.js" />
     <Content Include="Scripts\bootstrap.esm.js" />
