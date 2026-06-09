@@ -33,5 +33,28 @@ namespace NetCoreMVCEgitimi.Controllers
             var model = new Adres() { Ilce = "Merkez", Sehir = "Nevşehir", AcikAdres = "Güzelyurt Mh. 209 Sk. no: 2 D:2" };
             return View(model);
         }
+        [HttpPost]
+        public ActionResult AdresDetay(Adres adres)
+        {            
+            // işlemler yapılır
+            return View(adres);
+        }
+        public IActionResult KullaniciAdresDetay()
+        {
+            var kullanici = new Kullanici()
+            {
+                Ad = "Mustafa",
+                Soyad = "Döver",
+                Email = "mustafa@dover.co",
+                KullaniciAdi = "mustafa",
+                Sifre = "123"
+            };
+            var model = new UyeSayfasiViewModel
+            {
+                Kullanici = kullanici,
+                Adres = new Adres() { Ilce = "Merkez", Sehir = "Nevşehir", AcikAdres = "Güzelyurt Mh. 209 Sk. no: 2 D:2" }
+            };
+            return View(model); 
+        }
     }
 }
