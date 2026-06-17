@@ -1,0 +1,28 @@
+﻿@{
+    ViewBag.Title = "Session Oku";
+}
+
+<h2>Session Oku</h2>
+
+<h3>Session deki kullanıcı adı</h3>
+<h5>
+    FrontEnd: @Context.Session.GetString("username")
+</h5>
+<h5>
+    BackEnd: @TempData["kullaniciAdi"]
+</h5>
+
+<hr />
+
+<h3>Session deki kullanıcı guid</h3>
+<h5>
+    FrontEnd: @Context.Session.GetString("userguid")
+</h5>
+<h5>
+    BackEnd: @TempData["kullaniciguid"]
+</h5>
+
+<hr />
+
+<a href="SessionSil">Session Sil</a>
+

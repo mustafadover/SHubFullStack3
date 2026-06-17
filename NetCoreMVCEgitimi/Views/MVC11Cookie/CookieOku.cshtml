@@ -1,0 +1,29 @@
+﻿
+@{
+    ViewBag.Title = "Cookie Oku";
+}
+
+<h2>Cookie Oku</h2>
+
+<h3>Cookie deki kullanıcı adı</h3>
+<h5>
+    FrontEnd: @Context.Request.Cookies["username"]
+</h5>
+<h5>
+    BackEnd: @TempData["kullaniciAdi"]
+</h5>
+
+<hr />
+
+<h3>Cookie deki kullanıcı guid</h3>
+<h5>
+    FrontEnd: @Context.Request.Cookies["userguid"]
+</h5>
+<h5>
+    BackEnd: @TempData["kullaniciguid"]
+</h5>
+
+<hr />
+
+<a href="CookieSil">Cookie Sil</a>
+
