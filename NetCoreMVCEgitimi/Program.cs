@@ -44,7 +44,7 @@ namespace NetCoreMVCEgitimi
             // area kullanabilmek için aşağıdaki kodu yazdık
             app.MapControllerRoute(
                 name: "areas",
-                pattern: "{area=exists}/{controller=Main}/{action=Index}/{id?}")
+                pattern: "{area}/{controller=Main}/{action=Index}/{id?}")
                 .WithStaticAssets();
 
             app.MapControllerRoute(
