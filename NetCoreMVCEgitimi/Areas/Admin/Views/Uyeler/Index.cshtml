@@ -1,10 +1,10 @@
 @model IEnumerable<NetCoreMVCEgitimi.Models.Uye>
 
 @{
-    ViewData["Title"] = "Ãœyeler";
+    ViewData["Title"] = "Üyeler";
 }
 
-<h1>Ãœyeler</h1>
+<h1>Üyeler</h1>
 
 <p>
     <a asp-action="Create">Yeni Ekle</a>
@@ -43,41 +43,42 @@
         </tr>
     </thead>
     <tbody>
-@foreach (var item in Model) {
-        <tr>
-            <td>
-                @Html.DisplayFor(model => item.Ad)
-            </td>
-            <td>
-                @Html.DisplayFor(model => item.Soyad)
-            </td>
-            <td>
-                @Html.DisplayFor(model => item.Email)
-            </td>
-            <td>
-                @Html.DisplayFor(model => item.Telefon)
-            </td>
-            <td>
-                @Html.DisplayFor(model => item.TcKimlikNo)
-            </td>
-            <td>
-                @Html.DisplayFor(model => item.DogumTarihi)
-            </td>
-            <td>
-                @Html.DisplayFor(model => item.KullaniciAdi)
-            </td>
-            <td>
-                @Html.DisplayFor(model => item.Sifre)
-            </td>
-            <td>
-                @Html.DisplayFor(model => item.SifreTekrar)
-            </td>
-            <td>
-                <a asp-action="Edit" asp-route-id="@item.Id">DÃ¼zenle</a> |
-                <a asp-action="Details" asp-route-id="@item.Id">Detay</a> |
-                <a asp-action="Delete" asp-route-id="@item.Id">Sil</a>
-            </td>
-        </tr>
-}
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(model => item.Ad)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.Soyad)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.Email)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.Telefon)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.TcKimlikNo)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.DogumTarihi)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.KullaniciAdi)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.Sifre)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.SifreTekrar)
+                </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id">Düzenle</a> |
+                    <a asp-action="Details" asp-route-id="@item.Id">Detay</a> |
+                    <a asp-action="Delete" asp-route-id="@item.Id">Sil</a>
+                </td>
+            </tr>
+        }
     </tbody>
 </table>

@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="AspNetCoreWebAPI/AspNetCoreWebAPI.csproj" Id="ba8f620f-3183-40cd-86ea-91f378828a2c" />
   <Project Path="Konu01Degiskenler/Konu01Degiskenler.csproj" />
   <Project Path="Konu02TipDonusumleri/Konu02TipDonusumleri.csproj" Id="aaedcaa5-b216-4b23-a4bc-e4e3a1f8ad40" />
   <Project Path="Konu03Operatorler/Konu03Operatorler.csproj" Id="4dd65048-fda6-42fc-b241-29fb237c491e" />

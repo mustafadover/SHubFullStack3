@@ -6,7 +6,7 @@ using NetCoreMVCEgitimi.Models;
 namespace NetCoreMVCEgitimi.Areas.Admin.Controllers
 {
     [Area("Admin")]
-    [Authorize] // aşağıdaki işlemleri sadece giriş yapanlar yapabilsin
+    [Authorize] // aşağıdaki işlemleri sadece giriş yapanar yapabilsin
     public class UyelerController : Controller
     {
         private readonly UyeContext _context;
@@ -41,11 +41,11 @@ namespace NetCoreMVCEgitimi.Areas.Admin.Controllers
         {
             if (ModelState.IsValid)
             {
-                //senkron ekleme
-                //_context.Uyeler.Add(collection);
-                //_context.SaveChanges();
+                // senkron ekleme
+                // _context.Uyeler.Add(collection);
+                // _context.SaveChanges();
 
-                //asenkron ekleme
+                // asenkron ekleme
                 _context.Uyeler.AddAsync(collection);
                 _context.SaveChangesAsync();
 
@@ -57,7 +57,7 @@ namespace NetCoreMVCEgitimi.Areas.Admin.Controllers
         // GET: UyelerController/Edit/5
         public async Task<ActionResult> EditAsync(int id)
         {
-            // var model = _context.Uyeler.Find(id); //senkron
+            // var model = _context.Uyeler.Find(id); // senkron
             var model = await _context.Uyeler.FindAsync(id); // asenkron
             return View(model);
         }
@@ -77,9 +77,10 @@ namespace NetCoreMVCEgitimi.Areas.Admin.Controllers
                 }
                 catch
                 {
-                    ModelState.AddModelError("", "Hata oluştu");
+                    ModelState.AddModelError("", "Hata Oluştu!");
                 }
-            }            
+            }
+            
             return View(collection);
         }
 

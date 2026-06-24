@@ -2,9 +2,9 @@
 
 namespace NetCoreMVCEgitimi.Areas.Blog.Controllers
 {
+    [Area("Blog")]
     public class MainController : Controller
     {
-        [Area("Blog")]
         public IActionResult Index()
         {
             return View();
